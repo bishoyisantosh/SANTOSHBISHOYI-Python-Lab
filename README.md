@@ -18,6 +18,14 @@ Interactive Python learning practicals by Santosh Bishoyi. Change inputs and exp
 - [Play File Extension Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-19/python-extension-sort.html) — Extract a filename extension with case normalization. · [Python source](src/2026-12-19/python-extension-sort.py)
 - [Play Moving Window Maximum](https://bishoyisantosh.github.io/daily-programs/2026-12-19/python-moving-window.html) — Find the largest sum of a fixed-size consecutive window. · [Python source](src/2026-12-19/python-moving-window.py)
 
+## 20 December 2026
+
+- [Play Dictionary Merge Workshop](https://bishoyisantosh.github.io/daily-programs/2026-12-20/python-dict-merge.html) — Merge two dictionaries with the second value winning on a shared key. · [Python source](src/2026-12-20/python-dict-merge.py)
+- [Play Enumerate Label Maker](https://bishoyisantosh.github.io/daily-programs/2026-12-20/python-enumerate-labels.html) — Number a sequence of three classroom devices with enumerate. · [Python source](src/2026-12-20/python-enumerate-labels.py)
+- [Play Set Overlap Finder](https://bishoyisantosh.github.io/daily-programs/2026-12-20/python-set-overlap.html) — Find common device IDs in two sets using intersection. · [Python source](src/2026-12-20/python-set-overlap.py)
+- [Play Zip Pairing Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-20/python-zip-pairing.html) — Pair device names with ports using zip, stopping at the shortest list. · [Python source](src/2026-12-20/python-zip-pairing.py)
+- [Play Sort by Key Studio](https://bishoyisantosh.github.io/daily-programs/2026-12-20/python-key-sorting.html) — Sort device names by length or alphabetically using a key function. · [Python source](src/2026-12-20/python-key-sorting.py)
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Python example, run `python src/python-stock-reorder.py` with Python 3. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
