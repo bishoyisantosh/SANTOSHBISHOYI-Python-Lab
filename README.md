@@ -26,6 +26,14 @@ Interactive Python learning practicals by Santosh Bishoyi. Change inputs and exp
 - [Play Zip Pairing Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-20/python-zip-pairing.html) — Pair device names with ports using zip, stopping at the shortest list. · [Python source](src/2026-12-20/python-zip-pairing.py)
 - [Play Sort by Key Studio](https://bishoyisantosh.github.io/daily-programs/2026-12-20/python-key-sorting.html) — Sort device names by length or alphabetically using a key function. · [Python source](src/2026-12-20/python-key-sorting.py)
 
+## 21 December 2026
+
+- [Play Starred Unpacking Bench](https://bishoyisantosh.github.io/daily-programs/2026-12-21/python-starred-unpacking.html) — Capture the first, middle and final elements using starred assignment. · [Python source](src/2026-12-21/python-starred-unpacking.py)
+- [Play Truth Value Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-21/python-truth-value.html) — Test how zero, empty containers and non-empty strings behave with bool(). · [Python source](src/2026-12-21/python-truth-value.py)
+- [Play Lazy Yield Explorer](https://bishoyisantosh.github.io/daily-programs/2026-12-21/python-lazy-yield.html) — Consume only a chosen number of values from a generator of squares. · [Python source](src/2026-12-21/python-lazy-yield.py)
+- [Play Keyword-only Function Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-21/python-keyword-only.html) — Explore a function that requires a named unit parameter after *. · [Python source](src/2026-12-21/python-keyword-only.py)
+- [Play All and Any Device Check](https://bishoyisantosh.github.io/daily-programs/2026-12-21/python-all-any.html) — Compare all() and any() for three fictional device readiness flags. · [Python source](src/2026-12-21/python-all-any.py)
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Python example, run `python src/python-stock-reorder.py` with Python 3. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
