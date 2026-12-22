@@ -34,6 +34,14 @@ Interactive Python learning practicals by Santosh Bishoyi. Change inputs and exp
 - [Play Keyword-only Function Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-21/python-keyword-only.html) — Explore a function that requires a named unit parameter after *. · [Python source](src/2026-12-21/python-keyword-only.py)
 - [Play All and Any Device Check](https://bishoyisantosh.github.io/daily-programs/2026-12-21/python-all-any.html) — Compare all() and any() for three fictional device readiness flags. · [Python source](src/2026-12-21/python-all-any.py)
 
+## 22 December 2026
+
+- [Play Partition Text Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-22/python-partition-text.html) — Split a string at its first separator with str.partition. · [Python source](src/2026-12-22/python-partition-text.py)
+- [Play Partial Function Workshop](https://bishoyisantosh.github.io/daily-programs/2026-12-22/python-partial-function.html) — Bind a fixed multiplier with functools.partial before supplying another value. · [Python source](src/2026-12-22/python-partial-function.py)
+- [Play For Else Search Trace](https://bishoyisantosh.github.io/daily-programs/2026-12-22/python-for-else-search.html) — Observe how a loop-else clause runs only when the loop finishes without break. · [Python source](src/2026-12-22/python-for-else-search.py)
+- [Play Closure Counter Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/python-nonlocal-counter.html) — Use nonlocal to update a remembered value in a nested function. · [Python source](src/2026-12-22/python-nonlocal-counter.py)
+- [Play Data Class Record Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/python-dataclass-record.html) — Create a dataclass with an automatically generated initializer and equality comparison. · [Python source](src/2026-12-22/python-dataclass-record.py)
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Python example, run `python src/python-stock-reorder.py` with Python 3. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
