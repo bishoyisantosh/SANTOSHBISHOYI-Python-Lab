@@ -42,6 +42,14 @@ Interactive Python learning practicals by Santosh Bishoyi. Change inputs and exp
 - [Play Closure Counter Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/python-nonlocal-counter.html) — Use nonlocal to update a remembered value in a nested function. · [Python source](src/2026-12-22/python-nonlocal-counter.py)
 - [Play Data Class Record Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/python-dataclass-record.html) — Create a dataclass with an automatically generated initializer and equality comparison. · [Python source](src/2026-12-22/python-dataclass-record.py)
 
+## 26 December 2026
+
+- [Play Defaultdict Grouping Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-26/python-defaultdict-groups.html) — Group fictional equipment by category using collections.defaultdict(list). · [Python source](src/2026-12-26/python-defaultdict-groups.py)
+- [Play Backward Slice Explorer](https://bishoyisantosh.github.io/daily-programs/2026-12-26/python-slice-negative-step.html) — Use negative-step slicing to move backwards through a five-item sequence. · [Python source](src/2026-12-26/python-slice-negative-step.py)
+- [Play Decimal Rounding Bench](https://bishoyisantosh.github.io/daily-programs/2026-12-26/python-decimal-rounding.html) — Compare exact decimal half-up and half-even rounding to two decimal places. · [Python source](src/2026-12-26/python-decimal-rounding.py)
+- [Play Exception Suppression Trace](https://bishoyisantosh.github.io/daily-programs/2026-12-26/python-context-suppress.html) — Explore contextlib.suppress with a deliberately raised sample exception. · [Python source](src/2026-12-26/python-context-suppress.py)
+- [Play Cartesian Product Planner](https://bishoyisantosh.github.io/daily-programs/2026-12-26/python-cartesian-product.html) — Generate all combinations of fictional device types and room labels with itertools.product. · [Python source](src/2026-12-26/python-cartesian-product.py)
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Python example, run `python src/python-stock-reorder.py` with Python 3. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
