@@ -50,6 +50,14 @@ Interactive Python learning practicals by Santosh Bishoyi. Change inputs and exp
 - [Play Exception Suppression Trace](https://bishoyisantosh.github.io/daily-programs/2026-12-26/python-context-suppress.html) — Explore contextlib.suppress with a deliberately raised sample exception. · [Python source](src/2026-12-26/python-context-suppress.py)
 - [Play Cartesian Product Planner](https://bishoyisantosh.github.io/daily-programs/2026-12-26/python-cartesian-product.html) — Generate all combinations of fictional device types and room labels with itertools.product. · [Python source](src/2026-12-26/python-cartesian-product.py)
 
+## 27 December 2026
+
+- [Play String Translation Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-27/python-translate-label.html) — Replace or delete characters with str.translate and str.maketrans. · [Python source](src/2026-12-27/python-translate-label.py)
+- [Play Function Cache Trace](https://bishoyisantosh.github.io/daily-programs/2026-12-27/python-cache-hit-trace.html) — Explore memoization with functools.lru_cache and repeated calls. · [Python source](src/2026-12-27/python-cache-hit-trace.py)
+- [Play Integer Square Root Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-27/python-integer-square-root.html) — Use math.isqrt to determine the greatest integer whose square does not exceed a number. · [Python source](src/2026-12-27/python-integer-square-root.py)
+- [Play CSV Quoted Field Reader](https://bishoyisantosh.github.io/daily-programs/2026-12-27/python-csv-quoted-fields.html) — Parse a comma-separated record, including a field containing a quoted comma. · [Python source](src/2026-12-27/python-csv-quoted-fields.py)
+- [Play Median Data Workshop](https://bishoyisantosh.github.io/daily-programs/2026-12-27/python-median-data.html) — Find the median of a small unsorted dataset, including even-length lists. · [Python source](src/2026-12-27/python-median-data.py)
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Python example, run `python src/python-stock-reorder.py` with Python 3. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
