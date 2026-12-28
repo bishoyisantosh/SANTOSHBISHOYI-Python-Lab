@@ -1,0 +1,6 @@
+ticket_id,status,opened_on
+DEMO-001,open,2026-12-28
+DEMO-002,pending,2026-12-23
+DEMO-003,open,2026-12-18
+DEMO-004,open,2026-12-01
+DEMO-005,resolved,2026-11-28
