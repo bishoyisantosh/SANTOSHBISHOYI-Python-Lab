@@ -61,3 +61,12 @@ Interactive Python learning practicals by Santosh Bishoyi. Change inputs and exp
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Python example, run `python src/python-stock-reorder.py` with Python 3. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
+
+
+## 28 December 2026
+
+- [Play Path Suffix Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-28/python-path-suffix-inspector.html) — Inspect filename, stem and suffix with pathlib. Browser simulation. [Python source](src/2026-12-28/python-path-suffix-inspector.py)
+- [Play Cumulative Total Explorer](https://bishoyisantosh.github.io/daily-programs/2026-12-28/python-cumulative-total-explorer.html) — Build running totals with itertools.accumulate. Browser simulation. [Python source](src/2026-12-28/python-cumulative-total-explorer.py)
+- [Play Counter Frequency Board](https://bishoyisantosh.github.io/daily-programs/2026-12-28/python-counter-frequency-board.html) — Count repeated labels with collections.Counter. Browser simulation. [Python source](src/2026-12-28/python-counter-frequency-board.py)
+- [Play Statistics Spread Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-28/python-statistics-spread-lab.html) — Calculate mean and sample standard deviation. Browser simulation. [Python source](src/2026-12-28/python-statistics-spread-lab.py)
+- [Play Deque Rotation Simulator](https://bishoyisantosh.github.io/daily-programs/2026-12-28/python-deque-rotation-simulator.html) — Rotate a service queue with collections.deque. Browser simulation. [Python source](src/2026-12-28/python-deque-rotation-simulator.py)
