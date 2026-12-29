@@ -70,3 +70,12 @@ Open `index.html` in a browser to explore the interactive labs. For a Python exa
 - [Play Counter Frequency Board](https://bishoyisantosh.github.io/daily-programs/2026-12-28/python-counter-frequency-board.html) — Count repeated labels with collections.Counter. Browser simulation. [Python source](src/2026-12-28/python-counter-frequency-board.py)
 - [Play Statistics Spread Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-28/python-statistics-spread-lab.html) — Calculate mean and sample standard deviation. Browser simulation. [Python source](src/2026-12-28/python-statistics-spread-lab.py)
 - [Play Deque Rotation Simulator](https://bishoyisantosh.github.io/daily-programs/2026-12-28/python-deque-rotation-simulator.html) — Rotate a service queue with collections.deque. Browser simulation. [Python source](src/2026-12-28/python-deque-rotation-simulator.py)
+
+
+## 29 December 2026
+
+- [Play Heapq Smallest Values Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-29/python-heapq-smallest-lab.html) — Select the lowest values using heapq.nsmallest. Browser simulation. [Runnable Python source](src/2026-12-29/python-heapq-smallest-lab.py)
+- [Play Itertools GroupBy Status Board](https://bishoyisantosh.github.io/daily-programs/2026-12-29/python-groupby-status-board.html) — Sort records by key before grouping consecutive matches. Browser simulation. [Runnable Python source](src/2026-12-29/python-groupby-status-board.py)
+- [Play Zip Longest Reconciliation](https://bishoyisantosh.github.io/daily-programs/2026-12-29/python-zip-longest-reconcile.html) — Compare uneven inventory lists using itertools.zip_longest. Browser simulation. [Runnable Python source](src/2026-12-29/python-zip-longest-reconcile.py)
+- [Play Regex Named Groups Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-29/python-regex-named-groups.html) — Extract fields with named groups in Python regular expressions. Browser simulation. [Runnable Python source](src/2026-12-29/python-regex-named-groups.py)
+- [Play Calendar Month Grid](https://bishoyisantosh.github.io/daily-programs/2026-12-29/python-calendar-month-grid.html) — Display a month grid with calendar.monthcalendar. Browser simulation. [Runnable Python source](src/2026-12-29/python-calendar-month-grid.py)
