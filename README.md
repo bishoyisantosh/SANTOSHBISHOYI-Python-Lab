@@ -79,3 +79,11 @@ Open `index.html` in a browser to explore the interactive labs. For a Python exa
 - [Play Zip Longest Reconciliation](https://bishoyisantosh.github.io/daily-programs/2026-12-29/python-zip-longest-reconcile.html) — Compare uneven inventory lists using itertools.zip_longest. Browser simulation. [Runnable Python source](src/2026-12-29/python-zip-longest-reconcile.py)
 - [Play Regex Named Groups Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-29/python-regex-named-groups.html) — Extract fields with named groups in Python regular expressions. Browser simulation. [Runnable Python source](src/2026-12-29/python-regex-named-groups.py)
 - [Play Calendar Month Grid](https://bishoyisantosh.github.io/daily-programs/2026-12-29/python-calendar-month-grid.html) — Display a month grid with calendar.monthcalendar. Browser simulation. [Runnable Python source](src/2026-12-29/python-calendar-month-grid.py)
+
+
+## 30 December 2026
+- [Play Bisect Scoreboard Inserter](https://bishoyisantosh.github.io/daily-programs/2026-12-30/python-bisect-score-insert.html) — Insert a score into sorted order using bisect.insort. Browser simulation. [Python source](src/2026-12-30/python-bisect-score-insert.py)
+- [Play LRU Cache Route Planner](https://bishoyisantosh.github.io/daily-programs/2026-12-30/python-lru-cache-route.html) — Observe repeated lookups and cache hits. Browser simulation. [Python source](src/2026-12-30/python-lru-cache-route.py)
+- [Play JSON Pretty Print Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-30/python-json-pretty-printer.html) — Parse and format JSON with indentation and sorted keys. Browser simulation. [Python source](src/2026-12-30/python-json-pretty-printer.py)
+- [Play Decimal Invoice Calculator](https://bishoyisantosh.github.io/daily-programs/2026-12-30/python-decimal-invoice-total.html) — Calculate invoice totals with precise decimal arithmetic. Browser simulation. [Python source](src/2026-12-30/python-decimal-invoice-total.py)
+- [Play Itertools Product Grid](https://bishoyisantosh.github.io/daily-programs/2026-12-30/python-itertools-product-grid.html) — Generate combinations of devices and operating systems. Browser simulation. [Python source](src/2026-12-30/python-itertools-product-grid.py)
