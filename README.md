@@ -87,3 +87,11 @@ Open `index.html` in a browser to explore the interactive labs. For a Python exa
 - [Play JSON Pretty Print Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-30/python-json-pretty-printer.html) — Parse and format JSON with indentation and sorted keys. Browser simulation. [Python source](src/2026-12-30/python-json-pretty-printer.py)
 - [Play Decimal Invoice Calculator](https://bishoyisantosh.github.io/daily-programs/2026-12-30/python-decimal-invoice-total.html) — Calculate invoice totals with precise decimal arithmetic. Browser simulation. [Python source](src/2026-12-30/python-decimal-invoice-total.py)
 - [Play Itertools Product Grid](https://bishoyisantosh.github.io/daily-programs/2026-12-30/python-itertools-product-grid.html) — Generate combinations of devices and operating systems. Browser simulation. [Python source](src/2026-12-30/python-itertools-product-grid.py)
+
+## 31 December 2026
+
+- [Play SQLite Transaction Rollback Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-31/python-sqlite-transaction-rollback.html) — Commit or roll back an in-memory inventory transaction. Browser simulation. [Runnable Python source](src/2026-12-31/python-sqlite-transaction-rollback.py)
+- [Play Dataclass Slots Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-31/python-dataclass-slots-inspector.html) — Inspect dataclass fields and slots behavior. Browser simulation. [Runnable Python source](src/2026-12-31/python-dataclass-slots-inspector.py)
+- [Play SHA-256 Fingerprint Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-31/python-sha256-fingerprint-desk.html) — Generate and compare SHA-256 text fingerprints. Browser simulation. [Runnable Python source](src/2026-12-31/python-sha256-fingerprint-desk.py)
+- [Play Pathlib Glob Audit](https://bishoyisantosh.github.io/daily-programs/2026-12-31/python-pathlib-glob-audit.html) — Match sample paths against common glob patterns. Browser simulation. [Runnable Python source](src/2026-12-31/python-pathlib-glob-audit.py)
+- [Play Permutation Planner](https://bishoyisantosh.github.io/daily-programs/2026-12-31/python-permutation-planner.html) — Generate ordered selections without repeating an item. Browser simulation. [Runnable Python source](src/2026-12-31/python-permutation-planner.py)
