@@ -95,3 +95,12 @@ Open `index.html` in a browser to explore the interactive labs. For a Python exa
 - [Play SHA-256 Fingerprint Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-31/python-sha256-fingerprint-desk.html) — Generate and compare SHA-256 text fingerprints. Browser simulation. [Runnable Python source](src/2026-12-31/python-sha256-fingerprint-desk.py)
 - [Play Pathlib Glob Audit](https://bishoyisantosh.github.io/daily-programs/2026-12-31/python-pathlib-glob-audit.html) — Match sample paths against common glob patterns. Browser simulation. [Runnable Python source](src/2026-12-31/python-pathlib-glob-audit.py)
 - [Play Permutation Planner](https://bishoyisantosh.github.io/daily-programs/2026-12-31/python-permutation-planner.html) — Generate ordered selections without repeating an item. Browser simulation. [Runnable Python source](src/2026-12-31/python-permutation-planner.py)
+
+
+## 1 January 2027
+
+- [Play Itertools Combinations Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-01/python-itertools-combinations-lab.html) — Generate unique unordered pairs from selected items. Browser simulation. [Python source](src/2027-01-01/itertools-combinations-lab.py)
+- [Play Heapq Sorted Stream Merge](https://bishoyisantosh.github.io/daily-programs/2027-01-01/python-heapq-sorted-stream-merge.html) — Merge already-sorted score streams efficiently. Browser simulation. [Python source](src/2027-01-01/heapq-sorted-stream-merge.py)
+- [Play Textwrap Column Layout](https://bishoyisantosh.github.io/daily-programs/2027-01-01/python-textwrap-column-layout.html) — Wrap a notice into a fixed-width text column. Browser simulation. [Python source](src/2027-01-01/textwrap-column-layout.py)
+- [Play Fractions Ratio Workbench](https://bishoyisantosh.github.io/daily-programs/2027-01-01/python-fractions-ratio-workbench.html) — Add rational values without floating-point rounding. Browser simulation. [Python source](src/2027-01-01/fractions-ratio-workbench.py)
+- [Play Statistics Quantiles Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-01/python-statistics-quantiles-lab.html) — Find quartile cut points for a score dataset. Browser simulation. [Python source](src/2027-01-01/statistics-quantiles-lab.py)
