@@ -104,3 +104,12 @@ Open `index.html` in a browser to explore the interactive labs. For a Python exa
 - [Play Textwrap Column Layout](https://bishoyisantosh.github.io/daily-programs/2027-01-01/python-textwrap-column-layout.html) — Wrap a notice into a fixed-width text column. Browser simulation. [Python source](src/2027-01-01/textwrap-column-layout.py)
 - [Play Fractions Ratio Workbench](https://bishoyisantosh.github.io/daily-programs/2027-01-01/python-fractions-ratio-workbench.html) — Add rational values without floating-point rounding. Browser simulation. [Python source](src/2027-01-01/fractions-ratio-workbench.py)
 - [Play Statistics Quantiles Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-01/python-statistics-quantiles-lab.html) — Find quartile cut points for a score dataset. Browser simulation. [Python source](src/2027-01-01/statistics-quantiles-lab.py)
+
+
+## 2 January 2027
+
+- [Play CSV DictReader Practical](https://bishoyisantosh.github.io/daily-programs/2027-01-02/csv-dictreader-practical.html) — Read CSV rows as dictionaries and total a numeric column. Browser simulation. [Runnable Python source](src/2027-01-02/csv-dictreader-practical.py)
+- [Play ChainMap Settings Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-02/chainmap-settings-lab.html) — Resolve layered settings in user, school and default priority order. Browser simulation. [Runnable Python source](src/2027-01-02/chainmap-settings-lab.py)
+- [Play Single Dispatch Handler Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-02/singledispatch-handler-lab.html) — Select a handler based on whether the value is a number, boolean or text. Browser simulation. [Runnable Python source](src/2027-01-02/singledispatch-handler-lab.py)
+- [Play Itertools Pairwise Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-02/itertools-pairwise-lab.html) — Create overlapping adjacent pairs and calculate differences. Browser simulation. [Runnable Python source](src/2027-01-02/itertools-pairwise-lab.py)
+- [Play URL Query String Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-02/urllib-query-string-lab.html) — Encode query parameters and inspect their decoded values. Browser simulation. [Runnable Python source](src/2027-01-02/urllib-query-string-lab.py)
